@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vodkabet-casino.casino/sitemap.xml
